@@ -32,10 +32,6 @@
     <img src="https://img.shields.io/badge/💬_Чат_Сообщества-BUNKER__K0TA-7C3AED?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Chat"/>
   </a>
   &nbsp;
-  <a href="https://t.me/BunkerCatOSBot">
-    <img src="https://img.shields.io/badge/🤖_Telegram_Бот-BunkerCatOSBot-00B0FF?style=for-the-badge&logo=probot&logoColor=white" alt="Telegram Bot"/>
-  </a>
-  &nbsp;
   <a href="https://ant1ven0m.github.io/Bunker-Auto-Engine/">
     <img src="https://img.shields.io/badge/🌐_Официальный_Портал-Bunker_Engine-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Portal"/>
   </a>
@@ -100,7 +96,7 @@
   * 📋 **Репозиторий плагинов:** `https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/main/extera-plugins.json`
 
 * ⚡ **[Bunker Parser](https://github.com/ANT1VEN0M/BunkerParser)** — высокоскоростной автономный Android-парсер и нормализатор конфигураций на Xray.
-* 🤖 **Bunker OS Bot ([@BunkerCatOSBot](https://t.me/BunkerCatOSBot))** — Telegram-бот Бункера для публикации конфигураций и быстрой поддержки.
+* **BUNKER OS Bot:** проект закрыт и больше не поддерживается. Ссылки на старого бота удалены из актуальных контактов.
 
 ---
 
