@@ -97,7 +97,7 @@
   * 🌐 **Bunker Chat Translator (v1.2.7):** инлайн-переводчик чатов в реальном времени (Anti-Crash Edition, плавный запуск без сбоев жизненного цикла).
   * 📋 **Репозиторий плагинов:** `https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/main/extera-plugins.json`
 
-* ⚡ **[Bunker Parser](https://github.com/ANT1VEN0M/BunkerParser)** — высокоскоростной автономный Android-парсер и нормализатор конфигураций на Xray.
+* ⚡ **[Bunker Parser](https://github.com/ANT1VEN0M/BunkerParser)** — автономный Android-парсер на Xray с резервной проверкой Mihomo и оценкой качества узлов. **Важно:** опубликованные APK до ротации подписи скомпрометированы; v1.3.4 готовится с новым ключом, старые сборки пока не устанавливать.
 
 ---
 
