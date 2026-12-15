@@ -49,11 +49,11 @@
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-Android-22A6D5?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-UI-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-Windows-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-Desktop-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-Desktop-30363D?style=flat-square&logo=dotnet&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Xray](https://img.shields.io/badge/Xray-Network_Core-22A6D5?style=flat-square)
 ![Mihomo](https://img.shields.io/badge/Mihomo-Proxy_Core-F97316?style=flat-square)
