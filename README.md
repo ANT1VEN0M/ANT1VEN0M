@@ -17,27 +17,12 @@
 
 Главный принцип — не просто добавить функцию, а сделать её понятной, проверяемой и удобной в реальном использовании. Проекты развиваются постепенно: сборка, диагностика, обратная связь и исправления.
 
-## 🚀 Основные проекты
+<!-- AUTO_PROJECT_RELEASES_START -->
+## 🚀 Основные проекты и загрузки
 
-| Проект | Что это | Актуальная версия |
-|---|---|---|
-| [**Bunker VPN · Android**](https://github.com/ANT1VEN0M/BunkerVPN) | Android VPN-клиент на Xray Core: серверы и подписки, автоматический выбор, маршрутизация, WireGuard-импорт и инструменты подключения. | **1.4.10** |
-| [**OnPulse**](https://github.com/ANT1VEN0M/OnPulse) | Отдельный Android VPN-клиент на Xray: каталог подписок, управление серверами, проверки сервисов, замер скорости и Auto. | **0.6.3** |
-| [**Bunker Parser**](https://github.com/ANT1VEN0M/BunkerParser) | Android-инструмент проверки прокси через независимые движки **Xray или Mihomo**, оценки доступности сервисов и пинга. | **1.3.13** |
-| [**Bunker URL Test**](https://github.com/ANT1VEN0M/Bunker-Url-Test) | Монитор доступности сайтов и сервисов: фоновые проверки, история за 24 часа и уведомления о сбоях/восстановлении. | **1.1.7** |
-| [**Bunker VPN · Windows**](https://github.com/ANT1VEN0M/BunkerVPN-Windows) | Windows-клиент с TUN/WinTUN, подписками, диагностикой и отдельными режимами маршрутизации. | **1.0.19** |
-| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок, проверки узлов и веб-портал подключения. | В разработке |
+Этот блок обновляется автоматически из опубликованных GitHub Releases. Черновики и предварительные релизы не учитываются.
 
-### 📥 Скачать приложения
-
-- **Bunker VPN Android:** [ARM64 APK](https://github.com/ANT1VEN0M/BunkerVPN/releases/download/v1.4.10/BunkerVPN-arm64-v8a.apk) · [Universal APK](https://github.com/ANT1VEN0M/BunkerVPN/releases/download/v1.4.10/BunkerVPN-universal.apk)
-- **OnPulse:** [APK v0.6.3](https://github.com/ANT1VEN0M/OnPulse/releases/download/v0.6.3/OnPulse.apk)
-- **Bunker Parser:** [ARM64 APK v1.3.13](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.13/BunkerParser-v1.3.13-arm64-v8a.apk) · [Все архитектуры](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.3.13)
-- **Bunker URL Test:** [Universal APK v1.1.7](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.7/Bunker-Url-Test-v1.1.7-universal.apk)
-- **Bunker VPN Windows:** [Установщик v1.0.19](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.19/BunkerVPN-Windows-v1.0.19-Setup.exe) · [Portable ZIP](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.19/BunkerVPN-Windows-v1.0.19-Portable.zip)
-
-> Версии указаны по опубликованным GitHub Releases на момент обновления профиля. Возможности и совместимость конкретных узлов зависят от источников, протоколов и сети. Успешная CI-сборка сама по себе не означает, что каждый сценарий проверен на физическом устройстве.
-
+<!-- AUTO_PROJECT_RELEASES_END -->
 ## 🧰 Инструменты и разработки
 
 - **[Bunker Auto Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine)** — автоматизация подписок и сетевых проверок.
