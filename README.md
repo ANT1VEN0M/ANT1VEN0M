@@ -29,7 +29,7 @@
 | [**Bunker Parser**](https://github.com/ANT1VEN0M/BunkerParser) | Проверка прокси через независимые движки Xray или Mihomo. | **.1.3.14** | [Релиз](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v.1.3.14) |
 | [**Bunker URL Test**](https://github.com/ANT1VEN0M/Bunker-Url-Test) | Монитор доступности сайтов и сервисов, история и уведомления. | **1.1.7** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/tag/v1.1.7) |
 | [**Bunker VPN · Windows**](https://github.com/ANT1VEN0M/BunkerVPN-Windows) | Windows VPN-клиент с диагностикой и управлением подключением. | **1.0.19** | [Релиз](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/tag/v1.0.19) |
-| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612160747** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612160747) |
+| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612170644** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612170644) |
 
 ### 📥 Скачать
 
@@ -38,7 +38,7 @@
 - **Bunker Parser · .1.3.14:** [BunkerParser-v1.3.14-arm64-v8a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v.1.3.14/BunkerParser-v1.3.14-arm64-v8a.apk) · [BunkerParser-v1.3.14-armeabi-v7a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v.1.3.14/BunkerParser-v1.3.14-armeabi-v7a.apk) · [BunkerParser-v1.3.14-x86_64.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v.1.3.14/BunkerParser-v1.3.14-x86_64.apk)
 - **Bunker URL Test · 1.1.7:** [Bunker-Url-Test-v1.1.7-universal.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.7/Bunker-Url-Test-v1.1.7-universal.apk) · [Bunker-Url-Test-v1.1.7.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.7/Bunker-Url-Test-v1.1.7.apk)
 - **Bunker VPN · Windows · 1.0.19:** [BunkerVPN-Windows-v1.0.19-Portable.zip](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.19/BunkerVPN-Windows-v1.0.19-Portable.zip) · [BunkerVPN-Windows-v1.0.19-Setup.exe](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.19/BunkerVPN-Windows-v1.0.19-Setup.exe)
-- **Bunker Auto Engine · 1.2.202612160747:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612160747)
+- **Bunker Auto Engine · 1.2.202612170644:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612170644)
 
 > Автоматизация обновляет только сведения о релизах и загрузках. Описания функций поддерживаются отдельно. Если релиз не опубликован, профиль не придумывает версию или ссылку.
 <!-- AUTO_PROJECT_RELEASES_END -->
