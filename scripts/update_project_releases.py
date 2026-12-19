@@ -11,6 +11,8 @@ PROJECTS = [
     ("Bunker URL Test", "Bunker-Url-Test", "Монитор доступности сайтов и сервисов, история и уведомления."),
     ("Bunker VPN · Windows", "BunkerVPN-Windows", "Windows VPN-клиент с диагностикой и управлением подключением."),
     ("Bunker Auto Engine", "Bunker-Auto-Engine", "Автоматизация обработки VPN-подписок и сетевых проверок."),
+    ("Bunker Clipboard · Windows", "Bunker-Clipboard", "Лёгкая история буфера обмена для Windows 10/11."),
+    ("Bunker Clipboard · Android", "Bunker-Clipboard-Android", "Локальная история текста для Android."),
 ]
 START = "<!-- AUTO_PROJECT_RELEASES_START -->"
 END = "<!-- AUTO_PROJECT_RELEASES_END -->"
