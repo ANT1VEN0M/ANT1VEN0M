@@ -29,7 +29,7 @@
 | [**Bunker Parser**](https://github.com/ANT1VEN0M/BunkerParser) | Проверка прокси через независимые движки Xray или Mihomo. | **1.3.16** | [Релиз](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.3.16) |
 | [**Bunker URL Test**](https://github.com/ANT1VEN0M/Bunker-Url-Test) | Монитор доступности сайтов и сервисов, история и уведомления. | **1.1.10** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/tag/v1.1.10) |
 | [**Bunker VPN · Windows**](https://github.com/ANT1VEN0M/BunkerVPN-Windows) | Windows VPN-клиент с диагностикой и управлением подключением. | **1.0.21** | [Релиз](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/tag/v1.0.21) |
-| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612210853** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612210853) |
+| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612220708** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612220708) |
 | [**Bunker Clipboard · Windows**](https://github.com/ANT1VEN0M/Bunker-Clipboard) | Лёгкая история буфера обмена для Windows 10/11. | **1.0.1** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Clipboard/releases/tag/v1.0.1) |
 | [**Bunker Clipboard · Android**](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android) | Локальная история текста для Android. | **1.0.3** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/releases/tag/v1.0.3) |
 
@@ -40,7 +40,7 @@
 - **Bunker Parser · 1.3.16:** [BunkerParser-v1.3.16-arm64-v8a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-arm64-v8a.apk) · [BunkerParser-v1.3.16-armeabi-v7a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-armeabi-v7a.apk) · [BunkerParser-v1.3.16-x86_64.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-x86_64.apk)
 - **Bunker URL Test · 1.1.10:** [Bunker-Url-Test-v1.1.10-universal.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.10/Bunker-Url-Test-v1.1.10-universal.apk) · [Bunker-Url-Test-v1.1.10.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.10/Bunker-Url-Test-v1.1.10.apk)
 - **Bunker VPN · Windows · 1.0.21:** [BunkerVPN-Windows-v1.0.21-Portable.zip](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.21/BunkerVPN-Windows-v1.0.21-Portable.zip) · [BunkerVPN-Windows-v1.0.21-Setup.exe](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.21/BunkerVPN-Windows-v1.0.21-Setup.exe)
-- **Bunker Auto Engine · 1.2.202612210853:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612210853)
+- **Bunker Auto Engine · 1.2.202612220708:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612220708)
 - **Bunker Clipboard · Windows · 1.0.1:** [BunkerClipboard.exe](https://github.com/ANT1VEN0M/Bunker-Clipboard/releases/download/v1.0.1/BunkerClipboard.exe)
 - **Bunker Clipboard · Android · 1.0.3:** [app-release.apk](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/releases/download/v1.0.3/app-release.apk)
 
