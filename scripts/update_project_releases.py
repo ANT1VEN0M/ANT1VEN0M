@@ -37,7 +37,11 @@ def make_block():
             version = tag.lstrip("vV") or tag
             rows.append(f"| [**{display}**](https://github.com/{OWNER}/{repo}) | {description} | **{version}** | [Релиз]({release['html_url']}) |")
             assets = release.get("assets", [])
-            files = [\n                a for a in assets\n                if a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))\n                and not (a.get("name", "").lower().endswith(".apk") and any(flag in a.get("name", "").lower() for flag in ("debug", "unsigned")))\n            ]
+            files = [
+                a for a in assets
+                if a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))
+                and not (a.get("name", "").lower().endswith(".apk") and any(flag in a.get("name", "").lower() for flag in ("debug", "unsigned")))
+            ]
             links = [f"[{a['name']}]({a['browser_download_url']})" for a in files[:4]]
             downloads.append(f"- **{display} · {version}:** " + (" · ".join(links) if links else f"[страница релиза]({release['html_url']})"))
         except urllib.error.HTTPError as exc:
