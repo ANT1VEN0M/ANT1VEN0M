@@ -39,7 +39,10 @@ def make_block():
             assets = release.get("assets", [])
             files = [
                 a for a in assets
-                if a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))
+                if (
+                    a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))
+                    or a.get("name", "").lower().endswith(("-linux-amd64", "-linux-arm64"))
+                )
                 and not (a.get("name", "").lower().endswith(".apk") and any(flag in a.get("name", "").lower() for flag in ("debug", "unsigned")))
             ]
             links = [f"[{a['name']}]({a['browser_download_url']})" for a in files[:4]]
