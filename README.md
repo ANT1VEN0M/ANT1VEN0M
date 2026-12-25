@@ -26,10 +26,11 @@
 |---|---|---:|---|
 | [**Bunker VPN · Android**](https://github.com/ANT1VEN0M/BunkerVPN) | Android VPN-клиент на Xray Core. | **1.4.16** | [Релиз](https://github.com/ANT1VEN0M/BunkerVPN/releases/tag/v1.4.16) |
 | [**OnPulse**](https://github.com/ANT1VEN0M/OnPulse) | Android VPN-клиент на Xray с подписками, проверками сервисов и Auto. | **0.6.6** | [Релиз](https://github.com/ANT1VEN0M/OnPulse/releases/tag/v0.6.6) |
-| [**Bunker Parser**](https://github.com/ANT1VEN0M/BunkerParser) | Проверка прокси через независимые движки Xray или Mihomo. | **1.3.16** | [Релиз](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.3.16) |
+| [**Bunker Parser**](https://github.com/ANT1VEN0M/BunkerParser) | Проверка прокси через Xray и Mihomo; Android и Desktop. | **1.4.0** | [Релиз](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.4.0) |
+| [**BunkerPing**](https://github.com/ANT1VEN0M/BunkerPing) | Подбор маршрута WARP / WireGuard / MASQUE под сеть и игровые профили; Android и Desktop. | **0.5.2** | [Релиз](https://github.com/ANT1VEN0M/BunkerPing/releases/tag/v0.5.2) |
 | [**Bunker URL Test**](https://github.com/ANT1VEN0M/Bunker-Url-Test) | Монитор доступности сайтов и сервисов, история и уведомления. | **1.1.10** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/tag/v1.1.10) |
 | [**Bunker VPN · Windows**](https://github.com/ANT1VEN0M/BunkerVPN-Windows) | Windows VPN-клиент с диагностикой и управлением подключением. | **1.0.21** | [Релиз](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/tag/v1.0.21) |
-| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612240200** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612240200) |
+| [**Bunker Auto Engine**](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | Автоматизация обработки VPN-подписок и сетевых проверок. | **1.2.202612250156** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612250156) |
 | [**Bunker Clipboard · Windows**](https://github.com/ANT1VEN0M/Bunker-Clipboard) | Лёгкая история буфера обмена для Windows 10/11. | **1.0.1** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Clipboard/releases/tag/v1.0.1) |
 | [**Bunker Clipboard · Android**](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android) | Локальная история текста для Android. | **1.0.3** | [Релиз](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/releases/tag/v1.0.3) |
 
@@ -37,10 +38,11 @@
 
 - **Bunker VPN · Android · 1.4.16:** [BunkerVPN-arm64-v8a.apk](https://github.com/ANT1VEN0M/BunkerVPN/releases/download/v1.4.16/BunkerVPN-arm64-v8a.apk) · [BunkerVPN-universal.apk](https://github.com/ANT1VEN0M/BunkerVPN/releases/download/v1.4.16/BunkerVPN-universal.apk)
 - **OnPulse · 0.6.6:** [OnPulse.apk](https://github.com/ANT1VEN0M/OnPulse/releases/download/v0.6.6/OnPulse.apk)
-- **Bunker Parser · 1.3.16:** [BunkerParser-v1.3.16-arm64-v8a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-arm64-v8a.apk) · [BunkerParser-v1.3.16-armeabi-v7a.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-armeabi-v7a.apk) · [BunkerParser-v1.3.16-x86_64.apk](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.3.16/BunkerParser-v1.3.16-x86_64.apk)
+- **Bunker Parser · 1.4.0:** [страница релиза](https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.4.0) · [Desktop](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.4.0/BunkerParser-Desktop-1.4.0.zip) · [APK arm64](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.4.0/BunkerParser-v1.4.0-arm64-v8a.apk) · [APK armeabi-v7a](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.4.0/BunkerParser-v1.4.0-armeabi-v7a.apk) · [APK x86_64](https://github.com/ANT1VEN0M/BunkerParser/releases/download/v1.4.0/BunkerParser-v1.4.0-x86_64.apk)
 - **Bunker URL Test · 1.1.10:** [Bunker-Url-Test-v1.1.10-universal.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.10/Bunker-Url-Test-v1.1.10-universal.apk) · [Bunker-Url-Test-v1.1.10.apk](https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/download/v1.1.10/Bunker-Url-Test-v1.1.10.apk)
 - **Bunker VPN · Windows · 1.0.21:** [BunkerVPN-Windows-v1.0.21-Portable.zip](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.21/BunkerVPN-Windows-v1.0.21-Portable.zip) · [BunkerVPN-Windows-v1.0.21-Setup.exe](https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/download/v1.0.21/BunkerVPN-Windows-v1.0.21-Setup.exe)
-- **Bunker Auto Engine · 1.2.202612240200:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612240200)
+- **Bunker Auto Engine · 1.2.202612250156:** [страница релиза](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612250156)
+- **BunkerPing · 0.5.2:** [страница релиза и все сборки](https://github.com/ANT1VEN0M/BunkerPing/releases/tag/v0.5.2) · [Windows x64](https://github.com/ANT1VEN0M/BunkerPing/releases/download/v0.5.2/BunkerPing-0.5.2-windows-amd64.exe) · [Linux x64](https://github.com/ANT1VEN0M/BunkerPing/releases/download/v0.5.2/BunkerPing-0.5.2-linux-amd64)
 - **Bunker Clipboard · Windows · 1.0.1:** [BunkerClipboard.exe](https://github.com/ANT1VEN0M/Bunker-Clipboard/releases/download/v1.0.1/BunkerClipboard.exe)
 - **Bunker Clipboard · Android · 1.0.3:** [app-release.apk](https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/releases/download/v1.0.3/app-release.apk)
 
@@ -49,6 +51,7 @@
 ## 🧰 Инструменты и разработки
 
 - **[Bunker Auto Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine)** — автоматизация подписок и сетевых проверок.
+- **[BunkerPing](https://github.com/ANT1VEN0M/BunkerPing)** — подбор и диагностика WARP/WireGuard/MASQUE-маршрутов под игры; Android и Desktop.
 - **[Bunker URL Test](https://github.com/ANT1VEN0M/Bunker-Url-Test)** — контроль доступности сервисов и локальная история состояния сети.
 - **[Telegram Plugins](https://github.com/ANT1VEN0M/Bunker-Auto-Engine/tree/main/plugins)** — плагины и дополнительные инструменты для Telegram-клиентов.
 - **[Bunker Clipboard · Windows](https://github.com/ANT1VEN0M/Bunker-Clipboard)** — лёгкая история буфера обмена для Windows 10/11.
