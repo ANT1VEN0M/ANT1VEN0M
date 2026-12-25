@@ -7,7 +7,8 @@ OWNER = "ANT1VEN0M"
 PROJECTS = [
     ("Bunker VPN · Android", "BunkerVPN", "Android VPN-клиент на Xray Core."),
     ("OnPulse", "OnPulse", "Android VPN-клиент на Xray с подписками, проверками сервисов и Auto."),
-    ("Bunker Parser", "BunkerParser", "Проверка прокси через независимые движки Xray или Mihomo."),
+    ("Bunker Parser", "BunkerParser", "Проверка прокси через Xray и Mihomo; Android и Desktop."),
+    ("BunkerPing", "BunkerPing", "Подбор маршрута WARP / AmneziaWG / WireGuard / MASQUE под сеть и игровые профили; Android и Desktop."),
     ("Bunker URL Test", "Bunker-Url-Test", "Монитор доступности сайтов и сервисов, история и уведомления."),
     ("Bunker VPN · Windows", "BunkerVPN-Windows", "Windows VPN-клиент с диагностикой и управлением подключением."),
     ("Bunker Auto Engine", "Bunker-Auto-Engine", "Автоматизация обработки VPN-подписок и сетевых проверок."),
@@ -36,7 +37,7 @@ def make_block():
             version = tag.lstrip("vV") or tag
             rows.append(f"| [**{display}**](https://github.com/{OWNER}/{repo}) | {description} | **{version}** | [Релиз]({release['html_url']}) |")
             assets = release.get("assets", [])
-            files = [a for a in assets if a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))]
+            files = [\n                a for a in assets\n                if a.get("name", "").lower().endswith((".apk", ".exe", ".msi", ".zip"))\n                and not (a.get("name", "").lower().endswith(".apk") and any(flag in a.get("name", "").lower() for flag in ("debug", "unsigned")))\n            ]
             links = [f"[{a['name']}]({a['browser_download_url']})" for a in files[:4]]
             downloads.append(f"- **{display} · {version}:** " + (" · ".join(links) if links else f"[страница релиза]({release['html_url']})"))
         except urllib.error.HTTPError as exc:
