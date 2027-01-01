@@ -138,14 +138,14 @@ def main():
             lines.append(f"| {p['name']} | {status_ru.get(p['status'], p['status'])} | {run_link} | {rel_text} |")
         REPORT_DIR.mkdir(parents=True, exist_ok=True)
         report_path = REPORT_DIR / "latest.md"
-        report_path.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+        report_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         if bot_token and chat_id:
-            msg = "📊 BUNKER CONTROL CENTER — еженедельный отчёт\\n" + "\\n".join(
+            msg = "📊 BUNKER CONTROL CENTER — еженедельный отчёт\n" + "\n".join(
                 f"{p['name']}: {status_ru.get(p['status'], p['status'])}" for p in projects
             ) + (
-                f"\\n\\nИтого: {report['summary']['healthy']} из {report['summary']['total']} проектов работают."
-                f"\\nКритические сбои: {report['summary']['critical']}."
-                f"\\nПредупреждения: {report['summary']['warning']}."
+                f"\n\nИтого: {report['summary']['healthy']} из {report['summary']['total']} проектов работают."
+                f"\nКритические сбои: {report['summary']['critical']}."
+                f"\nПредупреждения: {report['summary']['warning']}."
             )
             try: telegram_send(bot_token, chat_id, msg)
             except Exception as exc: print(f"Telegram weekly report failed: {exc}", file=sys.stderr)
