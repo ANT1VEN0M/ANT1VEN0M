@@ -26,7 +26,7 @@ def request_json(url: str, token: str | None = None):
 def iso_now():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
-def collect(repo: str, token: str | None):
+def collect(repo: str, token: str | None, current_run_id: str | None = None):
     base = f"{API}/repos/{OWNER}/{repo}"
     item = {"name": repo, "url": f"https://github.com/{OWNER}/{repo}", "status": "unknown", "latest_run": None, "latest_release": None, "error": None}
     try:
@@ -34,7 +34,9 @@ def collect(repo: str, token: str | None):
         item["default_branch"] = meta.get("default_branch")
         item["visibility"] = meta.get("visibility")
         item["archived"] = meta.get("archived", False)
-        runs = request_json(base + "/actions/runs?branch=" + urllib.parse.quote(meta.get("default_branch", "main")) + "&per_page=1", token).get("workflow_runs", [])
+        runs = request_json(base + "/actions/runs?branch=" + urllib.parse.quote(meta.get("default_branch", "main")) + "&per_page=10", token).get("workflow_runs", [])
+        if current_run_id:
+            runs = [r for r in runs if str(r.get("id")) != str(current_run_id)]
         if runs:
             run = runs[0]
             item["latest_run"] = {k: run.get(k) for k in ("id", "name", "status", "conclusion", "created_at", "updated_at", "html_url", "head_branch")}
@@ -77,7 +79,8 @@ def main():
         try: old = json.loads(STATUS_FILE.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError): old = {}
     already = set(old.get("notified_alerts", []))
-    projects = [collect(name, token) for name in REPOS]
+    current_run_id = os.getenv("GITHUB_RUN_ID")
+    projects = [collect(name, token, current_run_id if name == OWNER else None) for name in REPOS]
     critical = [p for p in projects if p["status"] == "critical"]
     pending = []
     for p in critical:
