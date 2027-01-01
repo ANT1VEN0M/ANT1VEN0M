@@ -104,7 +104,7 @@ def main():
     if bot_token and chat_id:
         for key, project in pending:
             run = project.get("latest_run") or {}
-            message = "🚨 BUNKER CONTROL CENTER\\nКритический сбой: " + project["name"] + "\\nWorkflow: " + str(run.get("name") or "unknown") + "\\nRun: " + str(run.get("html_url") or project["url"])
+            message = "🚨 BUNKER CONTROL CENTER\nКритический сбой: " + project["name"] + "\nWorkflow: " + str(run.get("name") or "unknown") + "\nRun: " + str(run.get("html_url") or project["url"])
             try:
                 telegram_send(bot_token, chat_id, message)
                 already.add(key)
@@ -128,9 +128,9 @@ def main():
         report_path = REPORT_DIR / "latest.md"
         report_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         if bot_token and chat_id:
-            msg = "📊 BUNKER CONTROL CENTER — недельный отчёт\\n" + "\\n".join(
+            msg = "📊 BUNKER CONTROL CENTER — недельный отчёт\n" + "\n".join(
                 f"{p['name']}: {p['status']}" for p in projects
-            ) + f"\\nИтого: {report['summary']['healthy']}/{report['summary']['total']} healthy, critical: {report['summary']['critical']}."
+            ) + f"\nИтого: {report['summary']['healthy']}/{report['summary']['total']} healthy, critical: {report['summary']['critical']}."
             try: telegram_send(bot_token, chat_id, msg)
             except Exception as exc: print(f"Telegram weekly report failed: {exc}", file=sys.stderr)
         print(f"Weekly report written: {report_path}")
