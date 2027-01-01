@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T09:06:45.864Z",
+  "generated_at": "2027-01-01T09:15:09+00:00",
   "owner": "ANT1VEN0M",
   "summary": {
     "total": 10,
-    "healthy": 9,
+    "healthy": 8,
     "critical": 1,
-    "running": 0,
+    "running": 1,
     "warning": 0,
     "unknown": 0,
     "no_runs": 0
@@ -28,8 +28,13 @@
       },
       "latest_release": {
         "tag_name": "v1.4.18",
+        "published_at": "2026-12-28T15:08:19Z",
         "html_url": "https://github.com/ANT1VEN0M/BunkerVPN/releases/tag/v1.4.18"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "BunkerParser",
@@ -47,8 +52,13 @@
       },
       "latest_release": {
         "tag_name": "v1.4.0",
+        "published_at": "2026-12-25T02:02:50Z",
         "html_url": "https://github.com/ANT1VEN0M/BunkerParser/releases/tag/v1.4.0"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "Bunker-Auto-Engine",
@@ -66,8 +76,13 @@
       },
       "latest_release": {
         "tag_name": "v1.2.202612312157",
+        "published_at": "2026-12-31T21:57:32Z",
         "html_url": "https://github.com/ANT1VEN0M/Bunker-Auto-Engine/releases/tag/v1.2.202612312157"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "BunkerVPN-Windows",
@@ -85,8 +100,13 @@
       },
       "latest_release": {
         "tag_name": "v1.0.25",
+        "published_at": "2026-12-25T06:30:06Z",
         "html_url": "https://github.com/ANT1VEN0M/BunkerVPN-Windows/releases/tag/v1.0.25"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "Bunker-Url-Test",
@@ -104,8 +124,13 @@
       },
       "latest_release": {
         "tag_name": "v1.1.11",
+        "published_at": "2026-12-25T08:54:32Z",
         "html_url": "https://github.com/ANT1VEN0M/Bunker-Url-Test/releases/tag/v1.1.11"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "OnPulse",
@@ -123,27 +148,37 @@
       },
       "latest_release": {
         "tag_name": "v0.6.6",
+        "published_at": "2026-12-21T08:51:16Z",
         "html_url": "https://github.com/ANT1VEN0M/OnPulse/releases/tag/v0.6.6"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "BunkerPing",
       "url": "https://github.com/ANT1VEN0M/BunkerPing",
       "status": "healthy",
       "latest_run": {
-        "id": 51807828752,
-        "name": "gradle in /. - Update #1823812473",
+        "id": 51807828944,
+        "name": "gradle in / for com.android.application - Update #1823812548",
         "status": "completed",
         "conclusion": "success",
         "created_at": "2026-12-25T15:33:44Z",
-        "updated_at": "2026-12-25T15:34:25Z",
-        "html_url": "https://github.com/ANT1VEN0M/BunkerPing/actions/runs/51807828752",
+        "updated_at": "2026-12-25T15:34:38Z",
+        "html_url": "https://github.com/ANT1VEN0M/BunkerPing/actions/runs/51807828944",
         "head_branch": "main"
       },
       "latest_release": {
         "tag_name": "v0.5.2",
+        "published_at": "2026-12-25T01:57:53Z",
         "html_url": "https://github.com/ANT1VEN0M/BunkerPing/releases/tag/v0.5.2"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "Bunker-Clipboard",
@@ -161,43 +196,57 @@
       },
       "latest_release": {
         "tag_name": "v1.0.1",
+        "published_at": "2026-12-21T08:49:55Z",
         "html_url": "https://github.com/ANT1VEN0M/Bunker-Clipboard/releases/tag/v1.0.1"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "Bunker-Clipboard-Android",
       "url": "https://github.com/ANT1VEN0M/Bunker-Clipboard-Android",
       "status": "healthy",
       "latest_run": {
-        "id": 51827442571,
-        "name": "gradle in / for com.google.android.material:material, androidx.recyclerview:recyclerview, gradle-wrapper, androidx.core:core-ktx, com.google.zxing:core, org.mockito:mockito-core, androidx.compose:compose-bom, io.coil-kt.coil3:coil-compose, com.android.application, com.android.library, com.android.library, org.jetbrains.kotlin.android, org.jetbrains.kotlin.plugin.compose, org.jetbrains.kotlin.plugin.compose - Update #1824055172",
+        "id": 51827442581,
+        "name": "gradle in /. - Update #1824055079",
         "status": "completed",
         "conclusion": "success",
         "created_at": "2026-12-25T18:13:35Z",
-        "updated_at": "2026-12-25T18:20:20Z",
-        "html_url": "https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/actions/runs/51827442571",
+        "updated_at": "2026-12-25T18:14:19Z",
+        "html_url": "https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/actions/runs/51827442581",
         "head_branch": "main"
       },
       "latest_release": {
         "tag_name": "v1.0.3",
+        "published_at": "2026-12-21T08:50:42Z",
         "html_url": "https://github.com/ANT1VEN0M/Bunker-Clipboard-Android/releases/tag/v1.0.3"
-      }
+      },
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     },
     {
       "name": "ANT1VEN0M",
       "url": "https://github.com/ANT1VEN0M/ANT1VEN0M",
-      "status": "healthy",
+      "status": "running",
       "latest_run": {
-        "id": 52982574507,
-        "name": "Update project releases in profile",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-31T14:33:29Z",
-        "updated_at": "2026-12-31T14:33:44Z",
-        "html_url": "https://github.com/ANT1VEN0M/ANT1VEN0M/actions/runs/52982574507",
+        "id": 53117937699,
+        "name": "Bunker Control Center",
+        "status": "in_progress",
+        "conclusion": null,
+        "created_at": "2027-01-01T09:14:51Z",
+        "updated_at": "2027-01-01T09:14:55Z",
+        "html_url": "https://github.com/ANT1VEN0M/ANT1VEN0M/actions/runs/53117937699",
         "head_branch": "main"
       },
-      "latest_release": null
+      "latest_release": null,
+      "error": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false
     }
   ],
   "notified_alerts": []
