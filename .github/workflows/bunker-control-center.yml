@@ -5,6 +5,12 @@ on:
     - cron: "17 * * * *"
     - cron: "0 9 * * 1"
   workflow_dispatch:
+    inputs:
+      weekly_report:
+        description: "Generate and send the weekly report now"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +36,7 @@ jobs:
           BUNKER_TELEGRAM_BOT_TOKEN: ${{ secrets.BUNKER_TELEGRAM_BOT_TOKEN }}
           BUNKER_TELEGRAM_CHAT_ID: ${{ secrets.BUNKER_TELEGRAM_CHAT_ID }}
         run: |
-          if [ "${{ github.event.schedule }}" = "0 9 * * 1" ]; then
+          if [ "${{ github.event.schedule }}" = "0 9 * * 1" ] || [ "${{ inputs.weekly_report }}" = "true" ]; then
             python scripts/bunker_control_center.py --weekly
           else
             python scripts/bunker_control_center.py
@@ -46,4 +52,6 @@ jobs:
           git add status/bunker-status.json
           if [ -f reports/weekly/latest.md ]; then git add reports/weekly/latest.md; fi
           git commit -m "chore(control-center): refresh project health"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
           git push
