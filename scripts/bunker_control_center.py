@@ -119,21 +119,34 @@ def main():
         print("Telegram notifications are disabled: BUNKER_TELEGRAM_BOT_TOKEN and/or BUNKER_TELEGRAM_CHAT_ID are not configured.")
 
     if args.weekly:
-        lines = ["# Bunker Control Center — weekly report", "", f"Generated: {report['generated_at']}", "",
-                 f"Projects: {report['summary']['total']} | healthy: {report['summary']['healthy']} | critical: {report['summary']['critical']} | running: {report['summary']['running']} | unknown: {report['summary']['unknown']}", "",
-                 "| Project | Status | Latest run | Release |", "|---|---|---|---|"]
+        status_ru = {
+            "healthy": "работает",
+            "critical": "сбой",
+            "running": "выполняется",
+            "warning": "предупреждение",
+            "unknown": "неизвестно",
+            "no_runs": "нет запусков",
+        }
+        lines = ["# Bunker Control Center — еженедельный отчёт", "",
+                 f"Дата формирования: {report['generated_at']}", "",
+                 f"Всего проектов: {report['summary']['total']} | Работают: {report['summary']['healthy']} | Сбои: {report['summary']['critical']} | Выполняются: {report['summary']['running']} | Неизвестно: {report['summary']['unknown']}", "",
+                 "| Проект | Состояние | Последний запуск | Последний релиз |", "|---|---|---|---|"]
         for p in projects:
             run, rel = p.get("latest_run") or {}, p.get("latest_release") or {}
             run_link = f"[{run.get('conclusion') or run.get('status')}]({run.get('html_url')})" if run.get("html_url") else "—"
             rel_text = f"[{rel.get('tag_name')}]({rel.get('html_url')})" if rel.get("tag_name") else "—"
-            lines.append(f"| {p['name']} | {p['status']} | {run_link} | {rel_text} |")
+            lines.append(f"| {p['name']} | {status_ru.get(p['status'], p['status'])} | {run_link} | {rel_text} |")
         REPORT_DIR.mkdir(parents=True, exist_ok=True)
         report_path = REPORT_DIR / "latest.md"
-        report_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        report_path.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
         if bot_token and chat_id:
-            msg = "📊 BUNKER CONTROL CENTER — недельный отчёт\n" + "\n".join(
-                f"{p['name']}: {p['status']}" for p in projects
-            ) + f"\nИтого: {report['summary']['healthy']}/{report['summary']['total']} healthy, critical: {report['summary']['critical']}."
+            msg = "📊 BUNKER CONTROL CENTER — еженедельный отчёт\\n" + "\\n".join(
+                f"{p['name']}: {status_ru.get(p['status'], p['status'])}" for p in projects
+            ) + (
+                f"\\n\\nИтого: {report['summary']['healthy']} из {report['summary']['total']} проектов работают."
+                f"\\nКритические сбои: {report['summary']['critical']}."
+                f"\\nПредупреждения: {report['summary']['warning']}."
+            )
             try: telegram_send(bot_token, chat_id, msg)
             except Exception as exc: print(f"Telegram weekly report failed: {exc}", file=sys.stderr)
         print(f"Weekly report written: {report_path}")
