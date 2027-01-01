@@ -1,0 +1,48 @@
+name: Bunker Control Center
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bunker-control-center
+  cancel-in-progress: false
+
+jobs:
+  collect-and-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout control center
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect project health and send critical alerts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUNKER_TELEGRAM_BOT_TOKEN: ${{ secrets.BUNKER_TELEGRAM_BOT_TOKEN }}
+          BUNKER_TELEGRAM_CHAT_ID: ${{ secrets.BUNKER_TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 9 * * 1" ]; then
+            python scripts/bunker_control_center.py --weekly
+          else
+            python scripts/bunker_control_center.py
+          fi
+      - name: Commit status and weekly report
+        run: |
+          if git diff --quiet -- status/bunker-status.json reports/weekly/latest.md; then
+            echo "No status changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status/bunker-status.json reports/weekly/latest.md
+          git commit -m "chore(control-center): refresh project health"
+          git push
