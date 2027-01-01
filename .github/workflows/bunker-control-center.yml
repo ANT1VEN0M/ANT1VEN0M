@@ -43,6 +43,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add status/bunker-status.json\n          if [ -f reports/weekly/latest.md ]; then git add reports/weekly/latest.md; fi
+          git add status/bunker-status.json
+          if [ -f reports/weekly/latest.md ]; then git add reports/weekly/latest.md; fi
           git commit -m "chore(control-center): refresh project health"
           git push
